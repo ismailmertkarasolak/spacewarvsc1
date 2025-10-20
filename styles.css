@@ -1,0 +1,40 @@
+.screen {
+    width: 850px;
+    height: 676px;
+    border: solid black 1px;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgb(14, 14, 14);
+  
+}
+.screen div {
+    width: 50px;
+    height: 50px;  
+}
+.rock {
+    background-image: url('rock.png'); /* görselin adı */
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.spaceship {
+    
+    background-image: url('spaceship.png'); /* görselin adı */
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.bullet {
+    background-image: url('bullet.png'); /* görselin adı */
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.bum{
+    background-color: rgb(49, 49, 49);
+    border-radius: 10px;
+}
+
